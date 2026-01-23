@@ -20,6 +20,7 @@ Detectada em **Janeiro de 2026**, esta campanha de phishing utiliza uma infraest
 Você pode consumir a lista via `curl` ou `wget` para alimentar scripts de bloqueio locais:
 ```bash
 curl -s (https://raw.githubusercontent.com/kernelkill/threatfeeds/refs/heads/main/CorreiosPhishing2026)
+```
 
 ### 🖥️ Integração com Fortinet (FortiGate)
 
