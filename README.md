@@ -11,7 +11,7 @@ Detectada em **Janeiro de 2026**, esta campanha de phishing utiliza uma infraest
 - **Volume:** +30 domínios identificados e ativos até o momento da publicação.
 
 ## 📂 Conteúdo do Repositório
-- `domains.txt`: Lista plana (raw) contendo apenas os domínios maliciosos (um por linha), pronta para importação em firewalls, SIEMs e DNS Sinkholes.
+- `CorreiosPhishing2026.txt`: Lista plana (raw) contendo apenas os domínios maliciosos (um por linha), pronta para importação em firewalls, SIEMs e DNS Sinkholes.
 - `full_ioac.json`: (Opcional) Detalhes enriquecidos (IP, ASN, Data de Detecção).
 
 ## ⚙️ Como Utilizar
