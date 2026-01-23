@@ -19,7 +19,7 @@ Detectada em **Janeiro de 2026**, esta campanha de phishing utiliza uma infraest
 ### 1. Integração Genérica (Linux/Bash)
 Você pode consumir a lista via `curl` ou `wget` para alimentar scripts de bloqueio locais:
 ```bash
-curl -s [https://raw.githubusercontent.com/](https://raw.githubusercontent.com/)[SEU-USUARIO]/[SEU-REPO]/main/domains.txt
+curl -s (https://raw.githubusercontent.com/kernelkill/threatfeeds/refs/heads/main/CorreiosPhishing2026)
 
 ### 🖥️ Integração com Fortinet (FortiGate)
 
@@ -32,7 +32,7 @@ Este repositório pode ser consumido nativamente pelo FortiOS como um *External 
 4. Preencha os campos conforme abaixo:
    - **Name:** `ThreatFeed_Correios_Phishing` (ou outro de sua preferência)
    - **URI:** Cole a URL RAW do arquivo: 
-     `https://raw.githubusercontent.com/[SEU-USUARIO]/[SEU-REPO]/main/domains.txt`
+     `(https://raw.githubusercontent.com/kernelkill/threatfeeds/refs/heads/main/CorreiosPhishing2026)`
    - **HTTP Basic Authentication:** `Disable`
    - **Refresh Rate:** `60` minutos (recomendado para campanhas ativas)
    - **Status:** `Enable`
